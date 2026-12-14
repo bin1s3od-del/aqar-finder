@@ -1,162 +1,77 @@
-"""
-يجمع عروض البيع في جدة ومكة من تطبيق ديل (dealapp.sa) ويحفظها في data/listings.json
-يشتغل على GitHub Actions مجاناً — بدون أي توكن.
-
-ديل ينشر صفحاته العامة للبرامج (dealapp.sa/llms.txt) وكل إعلان فيه بيانات منظمة
-(schema.org RealEstateListing): السعر، الإحداثيات، رخصة فال، اسم المعلن.
-"""
-import json, re, time, html, sys, datetime as dt
-from pathlib import Path
-from urllib.parse import quote
-import requests
-
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "data" / "listings.json"
-CFG = json.loads((Path(__file__).parent / "sources.json").read_text(encoding="utf-8"))
-S = requests.Session()
-S.headers.update({"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36",
-                  "Accept-Language": "ar,en;q=0.8"})
-DELAY = 3.0
-
-def get(url):
-    for attempt in range(4):
-        r = S.get(url, timeout=30)
-        if r.status_code == 429:  # ديل يطلب نبطئ
-            time.sleep(int(r.headers.get("Retry-After", 0) or 0) or 30 * (attempt + 1))
-            continue
-        r.raise_for_status()
-        return r.text
-    r.raise_for_status()
-
-def ng_state(h):
-    m = re.search(r'<script id="ng-state"[^>]*>(.*?)</script>', h, re.S)
-    return json.loads(m.group(1)) if m else {}
-
-def schemas(h):
-    return {k: json.loads(v) for k, v in ng_state(h).get("schemaMarkupScripts", {}).items()
-            if isinstance(v, str) and v.startswith("{")}
-
-def page_text(h):
-    t = re.sub(r"<script.*?</script>|<style.*?</style>", "", h, flags=re.S)
-    t = html.unescape(re.sub(r"<[^>]+>", " | ", t))
-    return re.sub(r"(\s*\|\s*)+", " | ", t)
-
-def field(text, label):
-    m = re.search(re.escape(label) + r" \| ([^|]+) \|", text)
-    return m.group(1).strip() if m else None
-
-def num(s):
-    if s is None: return None
-    s = str(s).translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789"))
-    m = re.search(r"\d[\d,]*\.?\d*", s)
-    return float(m.group().replace(",", "")) if m else None
-
-def list_ads(city_slug):
-    ids = []
-    base = f"https://dealapp.sa/ar/{quote('السوق')}/{quote('الاعلانات')}/{quote(city_slug)}/{quote('جميع_العقارات')}/{quote('للبيع')}"
-    for p in range(1, CFG.get("max_pages", 5) + 1):
-        h = get(base + (f"?page={p}" if p > 1 else ""))
-        found = [x for x in dict.fromkeys(re.findall(r"ad-details/(\d+)", h)) if x not in ids]
-        if not found: break
-        ids += found
-        time.sleep(DELAY)
-    return ids
-
-def classify(name, desc):
-    """يرجع (النوع، رقم رخصة فال للوساطة إن وُجد). رقم ترخيص الإعلان ما يدل على شي لأنه إلزامي للكل."""
-    name, desc = name or "", desc or ""
-    blob = name + " " + desc
-    fal = None
-    m = re.search(r"(?:رخص[هة]\s*)?فال[^0-9]{0,15}(\d{7,12})", desc)
-    if m: fal = m.group(1)
-    if re.search(r"تطوير|المطور|مطور عقاري|developer", blob, re.I):
-        return "مطور", fal
-    if re.search(r"من المالك|المالك مباشر|مالك مباشر|بدون وسيط|بدون سعي|لا وسطاء|الوسطاء يمتنعون", blob):
-        return "مالك", fal
-    if fal or re.search(r"شرك[ةه]|مؤسس[ةه]|مكتب|العقاري|للعقار|عقارات|وسيط|السعي|عمولة\s*\d|\d\s*%\s*سعي", blob):
-        return "وسيط", fal
-    return "غير معروف", fal
-
-def ad(ad_id, city):
-    url = f"https://dealapp.sa/ar/ad-details/{ad_id}"
-    h = get(url)
-    sc = next((v for k, v in schemas(h).items() if k.startswith("real-estate-listing")), None)
-    if not sc: return None
-    text = page_text(h)
-    item, offer = sc.get("itemOffered", {}), sc.get("offers", {})
-    props = {p.get("name"): p.get("value") for p in item.get("additionalProperty", [])}
-    seller = offer.get("seller", {}) or {}
-    geo = item.get("geo", {}) or {}
-    title = next((v["name"] for k, v in schemas(h).items() if k == "breadcrumb-list-schema"
-                  for v in v.get("itemListElement", [])[-1:]), sc.get("name"))
-    district = None
-    m = re.search(r"في (.+?)، ", title or "")
-    if m: district = m.group(1)
-    price = num(offer.get("price"))
-    if not price or price < 10000: return None
-    lic = props.get("licenseNumber")
-    desc = sc.get("description", "")
-    adv_type, fal = classify(seller.get("name"), desc)
-    phone = None
-    pm = re.search(r"(?<!\d)(05\d{8}|9665\d{8})(?!\d)", desc.replace(" ", ""))
-    if pm: phone = pm.group(1)
-    return {
-        "id": f"deal-{ad_id}", "source": "ديل (Deal)", "source_key": "deal", "city": city,
-        "title": title, "type": props.get("propertyType"), "district": district,
-        "price": price, "rooms": num(field(text, "عدد الغرف")), "baths": num(field(text, "عدد دورات المياه")),
-        "area": num(field(text, "المساحة")),
-        "lat": geo.get("latitude"), "lng": geo.get("longitude"),
-        "advertiser_type": adv_type,
-        "advertiser": seller.get("name"), "developer": seller.get("name") if adv_type == "مطور" else None,
-        "fal_license": fal, "ad_license": lic,
-        "phone": phone, "url": url, "posted": sc.get("datePosted"),
-    }
-
-def main():
-    old = {}
-    if OUT.exists():
-        try:
-            prev = json.loads(OUT.read_text(encoding="utf-8"))
-            if not prev.get("sample"): old = {x["id"]: x for x in prev.get("listings", [])}
-        except Exception: pass
-    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
-    found, report = {}, []
-    for c in CFG["cities"]:
-        n = 0
-        try:
-            ids = list_ads(c["slug"])
-        except Exception as e:
-            report.append(f"ديل {c['name']}: خطأ في القائمة {e}"); continue
-        for i in ids:
-            o = old.get(f"deal-{i}")
-            if o and o.get("fetched", "") > (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)).isoformat():
-                found[o["id"]] = o; n += 1; continue
-            try:
-                rec = ad(i, c["name"])
-                if rec: rec["fetched"] = now
-                if rec: found[rec["id"]] = rec; n += 1
-            except Exception as e:
-                report.append(f"إعلان {i}: {e}")
-            time.sleep(DELAY)
-        report.append(f"✓ ديل - {c['name']}: {n} عرض")
-    print("\n".join(report))
-    for id_, rec in found.items():
-        o = old.get(id_)
-        rec["first_seen"] = o["first_seen"] if o else now
-        hist = (o or {}).get("price_history", [])
-        if not hist or hist[-1]["price"] != rec["price"]:
-            hist = hist + [{"date": now[:10], "price": rec["price"]}]
-        rec["price_history"] = hist[-10:]
-        rec["last_seen"] = now
-    # نخلي العروض القديمة اللي ما انشافت هالمرة لمدة 3 أيام
-    for id_, o in old.items():
-        if id_ not in found and o.get("last_seen", "") > (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat():
-            found[id_] = o
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    data = {"updated": now, "sample": False, "count": len(found), "report": report,
-            "listings": sorted(found.values(), key=lambda x: x.get("first_seen", ""), reverse=True)}
-    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"حُفظ {len(found)} عرض")
-
-if __name__ == "__main__":
-    main()
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"SF Arabic","Segoe UI",Tahoma,sans-serif;background:#f3f5f4;color:#1c2421;font-size:15px}
+header{background:#0f5132;color:#fff;padding:14px 16px calc(10px) ;padding-top:max(14px,env(safe-area-inset-top))}
+h1{margin:0;font-size:19px}
+#meta{font-size:12px;opacity:.85;margin-top:4px}
+#sampleBanner{background:#fff3cd;color:#664d03;padding:10px 16px;font-size:13px}
+#filters{padding:10px 12px;background:#fff;display:grid;gap:8px;position:sticky;top:0;z-index:500;box-shadow:0 1px 4px #0001}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+input,select{width:100%;padding:10px;border:1px solid #cfd8d3;border-radius:10px;font:inherit;background:#fff;color:inherit;min-height:42px}
+.chk{display:flex;align-items:center;gap:6px;font-size:14px}
+.chk input{width:auto;min-height:0}
+.tabs{display:flex;gap:8px;padding:10px 12px 0}
+.tabs button{flex:1;padding:10px;border:0;border-radius:10px;background:#dde5e1;font:inherit;font-weight:600;color:#1c2421}
+.tabs button.on{background:#0f5132;color:#fff}
+main{padding:10px 12px 40px}
+.card{background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 3px #0001}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.price{font-size:20px;font-weight:700;color:#0f5132}
+.ppm{font-size:12px;color:#5b6b64}
+.title{font-weight:600;margin:4px 0}
+.specs{color:#44544d;font-size:14px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.b{font-size:12px;padding:3px 9px;border-radius:20px;background:#eef2f0}
+.b.broker{background:#fde2e1;color:#9b1c1c;font-weight:700}
+.b.owner{background:#d9f2e3;color:#0f5132;font-weight:700}
+.b.dev{background:#dce8fb;color:#1d4ed8;font-weight:700}
+.b.unk{background:#eee;color:#555}
+.b.src{background:#fff4d6;color:#7a5200;font-weight:600}
+.b.new{background:#0f5132;color:#fff}
+.b.drop{background:#c2410c;color:#fff}
+.who{font-size:13px;color:#44544d;line-height:1.7}
+.actions{display:flex;gap:8px;margin-top:10px}
+.actions a{flex:1;text-align:center;padding:9px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px}
+.call{background:#0f5132;color:#fff}.wa{background:#25d366;color:#fff}.open{background:#eef2f0;color:#1c2421}
+.warn{background:#fde2e1;color:#9b1c1c;font-size:12px;padding:6px 9px;border-radius:8px;margin-top:6px}
+#map{height:calc(100vh - 260px);min-height:380px;border-radius:14px}
+.empty{text-align:center;color:#5b6b64;padding:40px 0}
+.leaflet-popup-content{font-family:inherit;direction:rtl}
+@media (prefers-color-scheme:dark){
+ body{background:#111614;color:#e6ece9}.card,#filters{background:#1b2320}
+ input,select{background:#111614;border-color:#33413b}.tabs button{background:#26312d;color:#e6ece9}
+ .b{background:#26312d}.specs,.who,.ppm{color:#a9b8b1}.open{background:#26312d;color:#e6ece9}
+}
+.sec{font-size:18px;margin:18px 0 4px}.note{font-size:13px;color:#5b6b64;margin:0 0 10px}
+.others{background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 3px #0001}
+.ot{font-size:14px;font-weight:600;margin-bottom:8px}.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{padding:9px 14px;border-radius:20px;background:#fff4d6;color:#7a5200;text-decoration:none;font-weight:700;font-size:14px}
+@media (prefers-color-scheme:dark){.others{background:#1b2320}}
+.row2b{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+.tb{min-height:40px;border:1px solid #cfd8d3;border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:4px}
+.tb.on{background:#fff4d6;border-color:#e0b84a;color:#7a5200}
+.more{margin-top:10px;background:#f3f5f4;border-radius:10px;padding:10px}
+.ct{width:100%;border-collapse:collapse;font-size:14px}.ct td{padding:4px 2px;border-bottom:1px solid #dde5e1}.ct td:last-child{text-align:left;font-weight:600}.ct .tot td{font-weight:800;color:#0f5132;border:0}
+.fin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}.fin label{font-size:12px;display:grid;gap:3px}.fin input{min-height:38px;padding:6px}
+.finr{margin-top:8px;font-size:14px;line-height:1.8}.finr .big{font-size:18px;color:#0f5132}.small{font-size:12px;color:#5b6b64;margin:6px 0 0}
+.noteRow{display:grid;grid-template-columns:1fr 1.6fr;gap:6px;margin-top:8px}.noteRow select,.noteRow input{min-height:40px;font-size:14px;padding:6px}
+.b.cheap{background:#d9f2e3;color:#0f5132;font-weight:700}.b.pricey{background:#fde2e1;color:#9b1c1c}.b.st{background:#e8e1fb;color:#4b2a9b;font-weight:700}
+#cmpbar{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:12px;right:12px;z-index:900;background:#1c2421;color:#fff;border-radius:14px;padding:10px 12px;display:flex;gap:8px;align-items:center;box-shadow:0 6px 20px #0004}
+#cmpbar span{flex:1;font-weight:700}#cmpbar button{min-height:40px;border:0;border-radius:10px;padding:0 14px;font:inherit;font-weight:700;background:#25d366;color:#fff}#cmpbar .ghost{background:#3a4842}
+#cmpbar[hidden],#modal[hidden]{display:none}
+#modal{position:fixed;inset:0;z-index:1000;background:#0008;display:flex;align-items:flex-end}
+.mbox{background:#fff;width:100%;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px;position:relative}
+.mbox h2{margin:0 0 10px;font-size:20px}.x{position:absolute;left:12px;top:10px;border:0;background:#eef2f0;border-radius:50%;width:40px;height:40px;font-size:18px}
+.scroll{overflow-x:auto}.cmp{border-collapse:collapse;font-size:13px;min-width:100%}.cmp td,.cmp th{border-bottom:1px solid #dde5e1;padding:7px 6px;vertical-align:top;text-align:right}
+.cmp td:first-child{font-weight:700;color:#5b6b64;white-space:nowrap}.cmp .b{font-size:11px}
+.tabs{flex-wrap:wrap}.tabs button{min-width:calc(50% - 4px)}
+@media (prefers-color-scheme:dark){.more{background:#111614}.mbox{background:#1b2320}.tb.on{background:#3a3010;color:#ffd77a}.x{background:#26312d;color:#fff}}
+.qbar{display:flex;gap:8px;margin:8px 0}.qbar button{flex:1;padding:12px;font-size:16px}
+.cf{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cf input,.cf select{padding:10px;font-size:16px;border:1px solid #ccc;border-radius:8px;width:100%;box-sizing:border-box}
+.go.wide{width:100%;margin:8px 0;padding:12px}
+.mkt{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.mkt div{background:#f1f6ff;border-radius:8px;padding:8px;text-align:center}.mkt small{display:block;color:#555}.mkt b{font-size:17px}
+.cr{display:flex;gap:8px;align-items:flex-start;border-bottom:1px solid #eee;padding:8px 0}.cr span{flex:1}.cr a{font-size:20px;text-decoration:none}
+.cact{position:sticky;bottom:0;background:#fff;display:flex;gap:6px;padding:8px 0}.cact .go{flex:1}
+.cli{display:flex;justify-content:space-between;align-items:center;gap:6px;border-bottom:1px solid #eee;padding:6px 0}.cli small{color:#666;flex:1}
+.mk tr[data-d]{cursor:pointer}#mkF{width:100%;padding:10px;font-size:16px;margin:6px 0;box-sizing:border-box}
+@media(prefers-color-scheme:dark){.mkt div{background:#1d2a3a}.mkt small{color:#aaa}.cact{background:#1b1b1b}}
