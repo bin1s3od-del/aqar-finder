@@ -42,3 +42,36 @@ main{padding:10px 12px 40px}
  .b{background:#26312d}.specs,.who,.ppm{color:#a9b8b1}.open{background:#26312d;color:#e6ece9}
 }
 .sec{font-size:18px;margin:18px 0 4px}.note{font-size:13px;color:#5b6b64;margin:0 0 10px}
+.others{background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 3px #0001}
+.ot{font-size:14px;font-weight:600;margin-bottom:8px}.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{padding:9px 14px;border-radius:20px;background:#fff4d6;color:#7a5200;text-decoration:none;font-weight:700;font-size:14px}
+@media (prefers-color-scheme:dark){.others{background:#1b2320}}
+.row2b{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}
+.tb{min-height:40px;border:1px solid #cfd8d3;border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:4px}
+.tb.on{background:#fff4d6;border-color:#e0b84a;color:#7a5200}
+.more{margin-top:10px;background:#f3f5f4;border-radius:10px;padding:10px}
+.ct{width:100%;border-collapse:collapse;font-size:14px}.ct td{padding:4px 2px;border-bottom:1px solid #dde5e1}.ct td:last-child{text-align:left;font-weight:600}.ct .tot td{font-weight:800;color:#0f5132;border:0}
+.fin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}.fin label{font-size:12px;display:grid;gap:3px}.fin input{min-height:38px;padding:6px}
+.finr{margin-top:8px;font-size:14px;line-height:1.8}.finr .big{font-size:18px;color:#0f5132}.small{font-size:12px;color:#5b6b64;margin:6px 0 0}
+.noteRow{display:grid;grid-template-columns:1fr 1.6fr;gap:6px;margin-top:8px}.noteRow select,.noteRow input{min-height:40px;font-size:14px;padding:6px}
+.b.cheap{background:#d9f2e3;color:#0f5132;font-weight:700}.b.pricey{background:#fde2e1;color:#9b1c1c}.b.st{background:#e8e1fb;color:#4b2a9b;font-weight:700}
+#cmpbar{position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:12px;right:12px;z-index:900;background:#1c2421;color:#fff;border-radius:14px;padding:10px 12px;display:flex;gap:8px;align-items:center;box-shadow:0 6px 20px #0004}
+#cmpbar span{flex:1;font-weight:700}#cmpbar button{min-height:40px;border:0;border-radius:10px;padding:0 14px;font:inherit;font-weight:700;background:#25d366;color:#fff}#cmpbar .ghost{background:#3a4842}
+#cmpbar[hidden],#modal[hidden]{display:none}
+#modal{position:fixed;inset:0;z-index:1000;background:#0008;display:flex;align-items:flex-end}
+.mbox{background:#fff;width:100%;max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px;position:relative}
+.mbox h2{margin:0 0 10px;font-size:20px}.x{position:absolute;left:12px;top:10px;border:0;background:#eef2f0;border-radius:50%;width:40px;height:40px;font-size:18px}
+.scroll{overflow-x:auto}.cmp{border-collapse:collapse;font-size:13px;min-width:100%}.cmp td,.cmp th{border-bottom:1px solid #dde5e1;padding:7px 6px;vertical-align:top;text-align:right}
+.cmp td:first-child{font-weight:700;color:#5b6b64;white-space:nowrap}.cmp .b{font-size:11px}
+.tabs{flex-wrap:wrap}.tabs button{min-width:calc(50% - 4px)}
+@media (prefers-color-scheme:dark){.more{background:#111614}.mbox{background:#1b2320}.tb.on{background:#3a3010;color:#ffd77a}.x{background:#26312d;color:#fff}}
+.qbar{display:flex;gap:8px;margin:8px 0}.qbar button{flex:1;padding:12px;font-size:16px}
+.cf{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cf input,.cf select{padding:10px;font-size:16px;border:1px solid #ccc;border-radius:8px;width:100%;box-sizing:border-box}
+.go.wide{width:100%;margin:8px 0;padding:12px}
+.mkt{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.mkt div{background:#f1f6ff;border-radius:8px;padding:8px;text-align:center}.mkt small{display:block;color:#555}.mkt b{font-size:17px}
+.cr{display:flex;gap:8px;align-items:flex-start;border-bottom:1px solid #eee;padding:8px 0}.cr span{flex:1}.cr a{font-size:20px;text-decoration:none}
+.cact{position:sticky;bottom:0;background:#fff;display:flex;gap:6px;padding:8px 0}.cact .go{flex:1}
+.cli{display:flex;justify-content:space-between;align-items:center;gap:6px;border-bottom:1px solid #eee;padding:6px 0}.cli small{color:#666;flex:1}
+.mk tr[data-d]{cursor:pointer}#mkF{width:100%;padding:10px;font-size:16px;margin:6px 0;box-sizing:border-box}
+@media(prefers-color-scheme:dark){.mkt div{background:#1d2a3a}.mkt small{color:#aaa}.cact{background:#1b1b1b}}
