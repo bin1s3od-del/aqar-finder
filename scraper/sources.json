@@ -1,21 +1,7 @@
 {
-  "max_pages": 5,
-  "sources": [
-    {"name": "عقار (Aqar)", "key": "aqar", "enabled": true, "city": "جدة",
-     "url": "https://sa.aqar.fm/عقارات-للبيع/جدة/{page}"},
-    {"name": "عقار (Aqar)", "key": "aqar", "enabled": true, "city": "مكة",
-     "url": "https://sa.aqar.fm/عقارات-للبيع/مكة-المكرمة/{page}"},
-    {"name": "ديل (Deal)", "key": "deal", "enabled": true, "city": "جدة",
-     "url": "https://dealapp.sa/ar/properties?city=jeddah&purpose=sale&page={page}"},
-    {"name": "ديل (Deal)", "key": "deal", "enabled": true, "city": "مكة",
-     "url": "https://dealapp.sa/ar/properties?city=makkah&purpose=sale&page={page}"},
-    {"name": "بيوت (Bayut)", "key": "bayut", "enabled": true, "city": "جدة",
-     "url": "https://www.bayut.sa/للبيع/عقارات/جدة/?page={page}"},
-    {"name": "بيوت (Bayut)", "key": "bayut", "enabled": true, "city": "مكة",
-     "url": "https://www.bayut.sa/للبيع/عقارات/مكة/?page={page}"},
-    {"name": "وصلت (Wasalt)", "key": "wasalt", "enabled": true, "city": "جدة",
-     "url": "https://wasalt.sa/ar/sale/search?city=jeddah&page={page}"},
-    {"name": "وصلت (Wasalt)", "key": "wasalt", "enabled": true, "city": "مكة",
-     "url": "https://wasalt.sa/ar/sale/search?city=makkah&page={page}"}
+  "max_pages": 6,
+  "cities": [
+    {"name": "جدة", "slug": "جدة"},
+    {"name": "مكة", "slug": "مكة_المكرمة"}
   ]
 }
