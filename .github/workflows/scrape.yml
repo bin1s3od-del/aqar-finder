@@ -1,0 +1,27 @@
+name: تحديث العقارات
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # كل 6 ساعات
+  workflow_dispatch:         # زر تشغيل يدوي من تبويب Actions
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python scraper/scrape.py
+      - name: حفظ البيانات
+        run: |
+          git config user.name "aqar-bot"
+          git config user.email "aqar-bot@users.noreply.github.com"
+          git add data/listings.json
+          git diff --cached --quiet || git commit -m "تحديث العروض $(date -u +%F-%H%M)"
+          git push
