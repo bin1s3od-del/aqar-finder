@@ -34,6 +34,7 @@
     <select id="sort"><option value="new">الأحدث</option><option value="pa">السعر ↑</option><option value="pd">السعر ↓</option><option value="ppm">سعر المتر ↑</option></select>
     <label class="chk"><input id="drops" type="checkbox"> نزل سعره</label>
   </div>
+  <div class="row2"><button type="submit" class="go">🔍 بحث</button><button type="reset" class="clr">مسح</button></div>
 </form>
 
 <nav class="tabs"><button data-v="list" class="on">القائمة <span id="cnt"></span></button><button data-v="map">الخريطة</button><button data-v="dir">دليل التواصل</button></nav>
@@ -46,5 +47,23 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="app.js"></script>
+<script>
+{
+  const f=document.getElementById("filters");
+  f.addEventListener("submit",e=>{
+    e.preventDefault();
+    document.activeElement.blur();
+    document.querySelector('.tabs button[data-v=list]').click();
+    document.querySelector(".tabs").scrollIntoView({behavior:"smooth"});
+  });
+  f.addEventListener("reset",()=>setTimeout(()=>f.dispatchEvent(new Event("input")),0));
+}
+</script>
+<style>
+.row2{display:grid;grid-template-columns:2fr 1fr;gap:8px}
+.go,.clr{min-height:46px;border:0;border-radius:10px;font:inherit;font-weight:700;font-size:16px}
+.go{background:#0f5132;color:#fff}.clr{background:#dde5e1;color:#1c2421}
+#filters{position:static}
+</style>
 </body>
 </html>
