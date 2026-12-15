@@ -302,3 +302,28 @@ document.addEventListener("click",e=>{const t=e.target.closest("[data-act]");if(
 document.addEventListener("change",e=>{if(e.target.id==="cAll")document.querySelectorAll(".cpick").forEach(c=>c.checked=e.target.checked)});
 document.addEventListener("input",e=>{if(e.target.id==="mkF"){const q=norm(e.target.value);document.querySelectorAll(".mk tr[data-d]").forEach(r=>r.hidden=q&&!norm(r.dataset.d).includes(q))}if(e.target.closest("#modal"))e.stopPropagation()},true);
 (function(){const b=document.createElement("div");b.className="qbar";b.innerHTML='<button class="go" data-act="client">👤 طلب عميل</button><button class="tb" data-act="market">📊 أسعار الأحياء</button>';document.querySelector(".tabs").before(b)})();
+
+// ===== مشاريع المطورين (من مواقعهم الرسمية) =====
+let PROJ=[];
+fetch("data/projects.json?"+Date.now()).then(r=>r.json()).then(d=>{PROJ=d.projects||[];const b=document.querySelector('[data-v=proj]');if(b)b.textContent=`🏗️ المشاريع (${PROJ.length})`}).catch(()=>{});
+function renderProj(){
+  const q=norm($("#pq").value),c=$("#city").value,s=$("#pst").value,dv=$("#pdev").value;
+  const L=PROJ.filter(p=>(!c||p.city===c)&&(!dv||p.dev===dv)&&(!s||(p.status||"").includes(s))&&(!q||norm(p.title+" "+p.district+" "+p.dev+" "+p.type).includes(q)));
+  $("#projList").innerHTML=`<p class="note">${L.length} مشروع — البيانات من مواقع المطورين الرسمية، تأكد من التوفر والسعر بالاتصال</p>`+L.map(p=>{
+    const mapU=p.lat?`https://maps.google.com/?q=${p.lat},${p.lng}`:p.map||`https://maps.google.com/?q=${encodeURIComponent(p.title+" "+(p.district||"")+" "+p.city)}`;
+    const msg=encodeURIComponent(`السلام عليكم، أستفسر عن مشروع ${p.title} — الوحدات المتوفرة والأسعار`);
+    return `<div class="card pj">${p.img?`<img loading="lazy" src="${esc(p.img)}" alt="">`:""}<div class="pjb">
+    <h3>${esc(p.title)}</h3><div class="badges"><span class="b dev">🏗️ ${esc(p.dev)}</span>${p.status?`<span class="b st">${esc(p.status)}</span>`:""}${p.type?`<span class="b">${esc(p.type)}</span>`:""}</div>
+    <div class="meta">📍 ${esc(p.city)}${p.district?" · حي "+esc(p.district):""}${p.price_from?` · يبدأ من <b>${fmt(p.price_from)}</b> ر.س`:""}</div>
+    ${p.desc?`<p class="pd">${esc(p.desc)}</p>`:""}
+    <div class="tools"><a class="tb" href="tel:${esc(p.phone)}">📞 اتصال</a>${p.wa?`<a class="tb" target="_blank" href="https://wa.me/${esc(p.wa)}?text=${msg}">💬 واتساب</a>`:""}<a class="tb" target="_blank" href="${esc(mapU)}">🗺️ الموقع</a><a class="tb" target="_blank" href="${esc(p.url)}">🔗 صفحة المشروع</a></div></div></div>`}).join("");
+}
+(function(){
+  const tabs=document.querySelector(".tabs"),b=document.createElement("button");b.dataset.v="proj";b.textContent="🏗️ المشاريع";tabs.insertBefore(b,tabs.querySelector('[data-v=dir]'));
+  const sec=document.createElement("section");sec.id="proj";sec.hidden=true;
+  sec.innerHTML=`<div class="pf"><input id="pq" placeholder="ابحث: حي، مطور، فلل، شقق..."><select id="pdev"><option value="">كل المطورين</option></select><select id="pst"><option value="">كل الحالات</option><option>جاهز</option><option>على الخارطة</option><option>قيد الإنشاء</option><option>مباع</option></select></div><div id="projList"></div>`;
+  $("#dir").after(sec);
+  document.querySelectorAll(".tabs button").forEach(x=>x.addEventListener("click",()=>{const on=x===b;sec.hidden=!on;if(on){document.querySelectorAll(".tabs button").forEach(y=>y.classList.toggle("on",y===b));["#list","#mapWrap","#dir"].forEach(s=>$(s).hidden=true);
+    const sel=$("#pdev");if(sel.options.length<2)[...new Set(PROJ.map(p=>p.dev))].forEach(d=>sel.add(new Option(d,d)));renderProj()}}));
+  sec.addEventListener("input",e=>{e.stopPropagation();renderProj()});sec.addEventListener("change",e=>{e.stopPropagation();renderProj()});
+})();
