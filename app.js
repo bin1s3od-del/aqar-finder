@@ -30,6 +30,7 @@ function save(){ const o={}; fields.forEach(f=>{const e=$("#"+f);o[f]=e.type==="
 function load(){ try{const o=JSON.parse(localStorage.f||"{}"); fields.forEach(f=>{if(o[f]!=null){const e=$("#"+f); e.type==="checkbox"?e.checked=o[f]:e.value=o[f]}})}catch{} }
 
 function dropped(x){ const h=x.price_history||[]; return h.length>1 && h[h.length-1].price < h[0].price; }
+function age(x){if(!x.posted)return"";const d=Math.floor((Date.now()-new Date(x.posted))/864e5);return ` · 🕒 ${d<1?"اليوم":d<30?"قبل "+d+" يوم":d<365?"قبل "+Math.round(d/30)+" شهر":"قبل سنة+"}`}
 function isNew(x){ return x.first_seen && (Date.now()-new Date(x.first_seen))/864e5 < 2; }
 
 function filtered(){
@@ -61,7 +62,7 @@ function card(x){
   return `<article class="card" data-id="${x.id}">
     <div class="top"><div class="price">${fmt(x.price)} ﷼</div>${x.area?`<div class="ppm">${fmt(x.price/x.area)} ﷼/م²</div>`:""}</div>
     <div class="title">${x.title||x.type||"عقار"}</div>
-    <div class="specs">📍 ${x.city}${x.district?" · حي "+x.district:""} ${x.rooms?` · 🛏 ${x.rooms} غرف`:""}${x.baths?` · 🚿 ${x.baths}`:""}${x.area?` · 📐 ${fmt(x.area)} م²`:""}</div>
+    <div class="specs">📍 ${x.city}${x.district?" · حي "+x.district:""} ${x.rooms?` · 🛏 ${x.rooms} غرف`:""}${x.baths?` · 🚿 ${x.baths}`:""}${x.area?` · 📐 ${fmt(x.area)} م²`:""}${age(x)}</div>
     <div class="badges">
       <span class="b src">المصدر: ${x.source}</span>
       <span class="b ${cls}">${label}</span>
