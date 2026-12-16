@@ -51,14 +51,25 @@ def num(s):
     m = re.search(r"\d[\d,]*\.?\d*", s)
     return float(m.group().replace(",", "")) if m else None
 
-def list_ads(city_slug):
+# التحديث السريع (كل ساعة): يوقف أول ما يلقى صفحتين كلها عروض نعرفها، لأن ديل يرتّب الأحدث أول
+# التحديث الكامل: مرة باليوم (الساعة 0 UTC) أو لما تشغّله يدوي
+import os
+QUICK = os.environ.get("FULL") != "1" and dt.datetime.now(dt.timezone.utc).hour != 0
+
+def list_ads(city_slug, known=()):
     ids = []
+    stale = 0
     base = f"https://dealapp.sa/ar/{quote('السوق')}/{quote('الاعلانات')}/{quote(city_slug)}/{quote('جميع_العقارات')}/{quote('للبيع')}"
     for p in range(1, CFG.get("max_pages", 80) + 1):
         h = get(base + (f"?page={p}" if p > 1 else ""))
         found = [x for x in dict.fromkeys(re.findall(r"ad-details/(\d+)", h)) if x not in ids]
-        if not found: break
+        if not found:
+            if p == 1: print(f"تنبيه: صفحة 1 رجعت بدون إعلانات (الحجم {len(h)} حرف) — غالباً ديل حاجب الطلب مؤقتاً", flush=True)
+            break
         ids += found
+        if QUICK and known:
+            stale = stale + 1 if all(f"deal-{x}" in known for x in found) else 0
+            if stale >= 2: break
         time.sleep(DELAY)
     print(f"{city_slug}: {len(ids)} إعلان في {p} صفحة", flush=True)
     return ids
@@ -126,7 +137,7 @@ def main():
     for c in CFG["cities"]:
         n = skipped = 0
         try:
-            ids = list_ads(c["slug"])
+            ids = list_ads(c["slug"], old)
         except Exception as e:
             report.append(f"ديل {c['name']}: خطأ في القائمة {e}"); continue
         for i in ids:
@@ -155,9 +166,17 @@ def main():
         rec["price_history"] = hist[-10:]
         rec["last_seen"] = now
     # نخلي العروض القديمة اللي ما انشافت هالمرة لمدة 3 أيام
+    # إذا ديل ما رجّع ولا عرض (حجب مؤقت)، نخلي كل العروض السابقة بدل ما تنحذف
+    blocked = not any(k for k in found)
+    if blocked: report.append("⚠️ ديل ما رجّع عروض هالمرة — خلّينا العروض السابقة كما هي")
     for id_, o in old.items():
-        if id_ not in found and o.get("last_seen", "") > (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat():
+        if id_ not in found and (blocked or QUICK or o.get("last_seen", "") > (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).isoformat()):
             found[id_] = o
+    # نشيل العروض اللي منشورة من أكثر من max_age_days (افتراضي سنة)
+    cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=CFG.get("max_age_days", 365))).isoformat()[:10]
+    old_n = len(found)
+    found = {k: v for k, v in found.items() if not v.get("posted") or v["posted"][:10] >= cut}
+    if old_n - len(found): report.append(f"شلنا {old_n - len(found)} عرض أقدم من {CFG.get('max_age_days', 365)} يوم")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     data = {"updated": now, "sample": False, "count": len(found), "report": report,
             "listings": sorted(found.values(), key=lambda x: x.get("first_seen", ""), reverse=True)}
