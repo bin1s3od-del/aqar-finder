@@ -1,6 +1,7 @@
 {
   "max_pages": 80,
-  "max_new_per_run": 1000,
+  "max_new_per_run": 300,
+  "max_age_days": 365,
   "cities": [
     {"name": "جدة", "slug": "جدة"},
     {"name": "مكة", "slug": "مكة_المكرمة"}
