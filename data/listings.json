@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T01:28+00:00",
+ "updated": "2026-12-24T08:50+00:00",
  "sample": false,
  "count": 1408,
  "report": [
   "✓ ديل - جدة: 30 عرض",
-  "✓ ديل - مكة: 60 عرض"
+  "✓ ديل - مكة: 30 عرض"
  ],
  "listings": [
   {
@@ -2885,7 +2885,7 @@
      "price": 750005.19
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-650363",
@@ -8837,7 +8837,7 @@
      "price": 460000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-645959",
@@ -8869,7 +8869,7 @@
      "price": 1350000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-622330",
@@ -8901,7 +8901,7 @@
      "price": 4800000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-650162",
@@ -8933,7 +8933,7 @@
      "price": 1150000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-650188",
@@ -12389,7 +12389,7 @@
      "price": 5000000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-575691",
@@ -13160,6 +13160,38 @@
    "last_seen": "2026-12-23T00:28+00:00"
   },
   {
+   "id": "deal-632230",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "دور للبيع في العتيبية، مكة المكرمة",
+   "type": "دور",
+   "district": "العتيبية",
+   "price": 300000.0,
+   "rooms": 2.0,
+   "baths": null,
+   "area": 92.56,
+   "lat": 21.441209761299437,
+   "lng": 39.81396893687838,
+   "advertiser_type": "غير معروف",
+   "advertiser": "احمد ابراهيم الحربي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7201235113",
+   "phone": "0573103377",
+   "url": "https://dealapp.sa/ar/ad-details/632230",
+   "posted": "2026-11-22T19:29:49.568Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-19T17:38+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 300000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
    "id": "deal-603678",
    "source": "ديل (Deal)",
    "source_key": "deal",
@@ -13603,38 +13635,6 @@
     {
      "date": "2026-12-19",
      "price": 700000.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-632230",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "دور للبيع في العتيبية، مكة المكرمة",
-   "type": "دور",
-   "district": "العتيبية",
-   "price": 300000.0,
-   "rooms": 2.0,
-   "baths": null,
-   "area": 92.56,
-   "lat": 21.441209761299437,
-   "lng": 39.81396893687838,
-   "advertiser_type": "غير معروف",
-   "advertiser": "احمد ابراهيم الحربي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7201235113",
-   "phone": "0573103377",
-   "url": "https://dealapp.sa/ar/ad-details/632230",
-   "posted": "2026-11-22T19:29:49.568Z",
-   "fetched": "2026-12-19T17:38+00:00",
-   "first_seen": "2026-12-19T17:38+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-19",
-     "price": 300000.0
     }
    ],
    "last_seen": "2026-12-23T00:28+00:00"
@@ -14333,7 +14333,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/647292",
    "posted": "2026-12-17T18:24:55.505Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-18T05:19+00:00",
    "price_history": [
     {
@@ -14341,7 +14341,7 @@
      "price": 850000.05
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-647409",
@@ -14909,7 +14909,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/647275",
    "posted": "2026-12-17T18:04:00.509Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-17T19:44+00:00",
    "price_history": [
     {
@@ -14917,7 +14917,7 @@
      "price": 1100000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-647258",
@@ -14941,7 +14941,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/647258",
    "posted": "2026-12-17T17:14:34.299Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-17T19:44+00:00",
    "price_history": [
     {
@@ -14949,7 +14949,7 @@
      "price": 470000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-646763",
@@ -15333,7 +15333,7 @@
      "price": 600000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-527834",
@@ -18949,7 +18949,39 @@
      "price": 2700000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-645898",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في العوالي، مكة المكرمة",
+   "type": "فيلا",
+   "district": "العوالي",
+   "price": 1800000.0,
+   "rooms": 9.0,
+   "baths": null,
+   "area": 360.0,
+   "lat": 21.35628534345358,
+   "lng": 39.911575638113,
+   "advertiser_type": "غير معروف",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100387130",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/645898",
+   "posted": "2026-12-15T14:40:20.575Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-16T18:56+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 1800000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-646113",
@@ -19880,38 +19912,6 @@
    "last_seen": "2026-12-23T00:28+00:00"
   },
   {
-   "id": "deal-645898",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في العوالي، مكة المكرمة",
-   "type": "فيلا",
-   "district": "العوالي",
-   "price": 1800000.0,
-   "rooms": 9.0,
-   "baths": null,
-   "area": 360.0,
-   "lat": 21.35628534345358,
-   "lng": 39.911575638113,
-   "advertiser_type": "غير معروف",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100387130",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/645898",
-   "posted": "2026-12-15T14:40:20.575Z",
-   "fetched": "2026-12-16T18:56+00:00",
-   "first_seen": "2026-12-16T18:56+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 1800000.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
    "id": "deal-646043",
    "source": "ديل (Deal)",
    "source_key": "deal",
@@ -20069,7 +20069,7 @@
      "price": 7000000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-644768",
@@ -20101,7 +20101,7 @@
      "price": 510000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-645461",
@@ -20133,7 +20133,7 @@
      "price": 450000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-625694",
@@ -20165,7 +20165,7 @@
      "price": 790000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-596657",
@@ -20197,7 +20197,327 @@
      "price": 550000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-636284",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في ولي العهد، مكة المكرمة",
+   "type": "فيلا",
+   "district": "ولي العهد",
+   "price": 1000000.0,
+   "rooms": 4.0,
+   "baths": null,
+   "area": 500.99,
+   "lat": 21.296712656910756,
+   "lng": 39.723098978304016,
+   "advertiser_type": "وسيط",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100353013",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/636284",
+   "posted": "2026-11-29T18:08:00.757Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1000000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-628140",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في العوالي، مكة المكرمة",
+   "type": "فيلا",
+   "district": "العوالي",
+   "price": 1550000.0,
+   "rooms": 8.0,
+   "baths": null,
+   "area": 321.0,
+   "lat": 21.356433742993236,
+   "lng": 39.88045580565108,
+   "advertiser_type": "غير معروف",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100250484",
+   "phone": "0504448743",
+   "url": "https://dealapp.sa/ar/ad-details/628140",
+   "posted": "2026-11-15T22:35:20.244Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1550000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-612949",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في الشامية، مكة المكرمة",
+   "type": "فيلا",
+   "district": "الشامية",
+   "price": 1500000.0,
+   "rooms": 6.0,
+   "baths": null,
+   "area": 450.0,
+   "lat": 21.33295334918725,
+   "lng": 39.69780108539968,
+   "advertiser_type": "وسيط",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100333395",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/612949",
+   "posted": "2026-10-20T16:00:56.139Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1500000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-604259",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في الشامية، مكة المكرمة",
+   "type": "فيلا",
+   "district": "الشامية",
+   "price": 2000000.0,
+   "rooms": 7.0,
+   "baths": null,
+   "area": 623.06,
+   "lat": 21.332959558599423,
+   "lng": 39.687277208172546,
+   "advertiser_type": "غير معروف",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100329256",
+   "phone": "0504448743",
+   "url": "https://dealapp.sa/ar/ad-details/604259",
+   "posted": "2026-10-06T16:35:31.948Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 2000000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-603373",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "شقة للبيع في المحمدية، مكة المكرمة",
+   "type": "شقة",
+   "district": "المحمدية",
+   "price": 800000.0,
+   "rooms": 6.0,
+   "baths": null,
+   "area": 227.2,
+   "lat": 21.363650795314783,
+   "lng": 39.78573853879403,
+   "advertiser_type": "غير معروف",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100328487",
+   "phone": "0504448743",
+   "url": "https://dealapp.sa/ar/ad-details/603373",
+   "posted": "2026-10-05T09:42:18.934Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 800000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-586514",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "دور للبيع في العكيشية، مكة المكرمة",
+   "type": "دور",
+   "district": "العكيشية",
+   "price": 850000.0,
+   "rooms": 5.0,
+   "baths": null,
+   "area": 312.5,
+   "lat": 21.269583447985216,
+   "lng": 39.838253305379325,
+   "advertiser_type": "غير معروف",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100318476",
+   "phone": "0504448743",
+   "url": "https://dealapp.sa/ar/ad-details/586514",
+   "posted": "2026-09-07T21:37:10.320Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 850000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-586508",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض سكنية للبيع في شعب عامر وشعب علي، مكة المكرمة",
+   "type": "ارض سكنية",
+   "district": "شعب عامر وشعب علي",
+   "price": 600298.26,
+   "rooms": null,
+   "baths": null,
+   "area": 624.66,
+   "lat": 21.27626774244836,
+   "lng": 39.79682944296208,
+   "advertiser_type": "غير معروف",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100319041",
+   "phone": "0504448743",
+   "url": "https://dealapp.sa/ar/ad-details/586508",
+   "posted": "2026-09-07T21:23:27.984Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 600298.26
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-568018",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في المحمدية، مكة المكرمة",
+   "type": "فيلا",
+   "district": "المحمدية",
+   "price": 2000000.0,
+   "rooms": 10.0,
+   "baths": null,
+   "area": 500.0,
+   "lat": 21.369015394979588,
+   "lng": 39.787781510329665,
+   "advertiser_type": "غير معروف",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100309269",
+   "phone": "0504448743",
+   "url": "https://dealapp.sa/ar/ad-details/568018",
+   "posted": "2026-08-11T18:58:09.131Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 2000000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-553439",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض سكنية للبيع في العكيشية، مكة المكرمة",
+   "type": "ارض سكنية",
+   "district": "العكيشية",
+   "price": 850200.0,
+   "rooms": null,
+   "baths": null,
+   "area": 600.0,
+   "lat": 21.221555401129514,
+   "lng": 39.831902734291916,
+   "advertiser_type": "غير معروف",
+   "advertiser": "شريفه صقر العنزي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100302406",
+   "phone": "0504448743",
+   "url": "https://dealapp.sa/ar/ad-details/553439",
+   "posted": "2026-07-20T04:12:14.009Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 850200.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-626147",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "شقة للبيع في العمرة الجديدة، مكة المكرمة",
+   "type": "شقة",
+   "district": "العمرة الجديدة",
+   "price": 500000.0,
+   "rooms": 4.0,
+   "baths": null,
+   "area": 150.44,
+   "lat": 21.543946899734106,
+   "lng": 39.79473058799557,
+   "advertiser_type": "وسيط",
+   "advertiser": "فيصل بن مغرم فايع عسيري",
+   "developer": null,
+   "fal_license": "1100005743",
+   "ad_license": "7100348956",
+   "phone": "0599995248",
+   "url": "https://dealapp.sa/ar/ad-details/626147",
+   "posted": "2026-11-12T11:57:30.354Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 500000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-480248",
@@ -34248,294 +34568,6 @@
    "last_seen": "2026-12-23T00:28+00:00"
   },
   {
-   "id": "deal-636284",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في ولي العهد، مكة المكرمة",
-   "type": "فيلا",
-   "district": "ولي العهد",
-   "price": 1000000.0,
-   "rooms": 4.0,
-   "baths": null,
-   "area": 500.99,
-   "lat": 21.296712656910756,
-   "lng": 39.723098978304016,
-   "advertiser_type": "وسيط",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100353013",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/636284",
-   "posted": "2026-11-29T18:08:00.757Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 1000000.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-628140",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في العوالي، مكة المكرمة",
-   "type": "فيلا",
-   "district": "العوالي",
-   "price": 1550000.0,
-   "rooms": 8.0,
-   "baths": null,
-   "area": 321.0,
-   "lat": 21.356433742993236,
-   "lng": 39.88045580565108,
-   "advertiser_type": "غير معروف",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100250484",
-   "phone": "0504448743",
-   "url": "https://dealapp.sa/ar/ad-details/628140",
-   "posted": "2026-11-15T22:35:20.244Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 1550000.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-612949",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في الشامية، مكة المكرمة",
-   "type": "فيلا",
-   "district": "الشامية",
-   "price": 1500000.0,
-   "rooms": 6.0,
-   "baths": null,
-   "area": 450.0,
-   "lat": 21.33295334918725,
-   "lng": 39.69780108539968,
-   "advertiser_type": "وسيط",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100333395",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/612949",
-   "posted": "2026-10-20T16:00:56.139Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 1500000.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-604259",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في الشامية، مكة المكرمة",
-   "type": "فيلا",
-   "district": "الشامية",
-   "price": 2000000.0,
-   "rooms": 7.0,
-   "baths": null,
-   "area": 623.06,
-   "lat": 21.332959558599423,
-   "lng": 39.687277208172546,
-   "advertiser_type": "غير معروف",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100329256",
-   "phone": "0504448743",
-   "url": "https://dealapp.sa/ar/ad-details/604259",
-   "posted": "2026-10-06T16:35:31.948Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 2000000.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-603373",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "شقة للبيع في المحمدية، مكة المكرمة",
-   "type": "شقة",
-   "district": "المحمدية",
-   "price": 800000.0,
-   "rooms": 6.0,
-   "baths": null,
-   "area": 227.2,
-   "lat": 21.363650795314783,
-   "lng": 39.78573853879403,
-   "advertiser_type": "غير معروف",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100328487",
-   "phone": "0504448743",
-   "url": "https://dealapp.sa/ar/ad-details/603373",
-   "posted": "2026-10-05T09:42:18.934Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 800000.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-586514",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "دور للبيع في العكيشية، مكة المكرمة",
-   "type": "دور",
-   "district": "العكيشية",
-   "price": 850000.0,
-   "rooms": 5.0,
-   "baths": null,
-   "area": 312.5,
-   "lat": 21.269583447985216,
-   "lng": 39.838253305379325,
-   "advertiser_type": "غير معروف",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100318476",
-   "phone": "0504448743",
-   "url": "https://dealapp.sa/ar/ad-details/586514",
-   "posted": "2026-09-07T21:37:10.320Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 850000.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-586508",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض سكنية للبيع في شعب عامر وشعب علي، مكة المكرمة",
-   "type": "ارض سكنية",
-   "district": "شعب عامر وشعب علي",
-   "price": 600298.26,
-   "rooms": null,
-   "baths": null,
-   "area": 624.66,
-   "lat": 21.27626774244836,
-   "lng": 39.79682944296208,
-   "advertiser_type": "غير معروف",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100319041",
-   "phone": "0504448743",
-   "url": "https://dealapp.sa/ar/ad-details/586508",
-   "posted": "2026-09-07T21:23:27.984Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 600298.26
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-568018",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في المحمدية، مكة المكرمة",
-   "type": "فيلا",
-   "district": "المحمدية",
-   "price": 2000000.0,
-   "rooms": 10.0,
-   "baths": null,
-   "area": 500.0,
-   "lat": 21.369015394979588,
-   "lng": 39.787781510329665,
-   "advertiser_type": "غير معروف",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100309269",
-   "phone": "0504448743",
-   "url": "https://dealapp.sa/ar/ad-details/568018",
-   "posted": "2026-08-11T18:58:09.131Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 2000000.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-553439",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض سكنية للبيع في العكيشية، مكة المكرمة",
-   "type": "ارض سكنية",
-   "district": "العكيشية",
-   "price": 850200.0,
-   "rooms": null,
-   "baths": null,
-   "area": 600.0,
-   "lat": 21.221555401129514,
-   "lng": 39.831902734291916,
-   "advertiser_type": "غير معروف",
-   "advertiser": "شريفه صقر العنزي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100302406",
-   "phone": "0504448743",
-   "url": "https://dealapp.sa/ar/ad-details/553439",
-   "posted": "2026-07-20T04:12:14.009Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 850200.0
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
    "id": "deal-644996",
    "source": "ديل (Deal)",
    "source_key": "deal",
@@ -36771,38 +36803,6 @@
     {
      "date": "2026-12-15",
      "price": 850504.35
-    }
-   ],
-   "last_seen": "2026-12-23T00:28+00:00"
-  },
-  {
-   "id": "deal-626147",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "شقة للبيع في العمرة الجديدة، مكة المكرمة",
-   "type": "شقة",
-   "district": "العمرة الجديدة",
-   "price": 500000.0,
-   "rooms": 4.0,
-   "baths": null,
-   "area": 150.44,
-   "lat": 21.543946899734106,
-   "lng": 39.79473058799557,
-   "advertiser_type": "وسيط",
-   "advertiser": "فيصل بن مغرم فايع عسيري",
-   "developer": null,
-   "fal_license": "1100005743",
-   "ad_license": "7100348956",
-   "phone": "0599995248",
-   "url": "https://dealapp.sa/ar/ad-details/626147",
-   "posted": "2026-11-12T11:57:30.354Z",
-   "fetched": "2026-12-15T10:39+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 500000.0
     }
    ],
    "last_seen": "2026-12-23T00:28+00:00"
@@ -41117,7 +41117,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/644725",
    "posted": "2026-12-13T20:05:03.680Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41125,7 +41125,7 @@
      "price": 460000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-644500",
@@ -41149,7 +41149,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/644500",
    "posted": "2026-12-13T14:18:17.471Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41157,7 +41157,7 @@
      "price": 600000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-644458",
@@ -41181,7 +41181,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/644458",
    "posted": "2026-12-13T13:21:05.970Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41189,7 +41189,7 @@
      "price": 355000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-642532",
@@ -41213,7 +41213,7 @@
    "phone": "0503783214",
    "url": "https://dealapp.sa/ar/ad-details/642532",
    "posted": "2026-12-09T21:16:36.120Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41221,7 +41221,7 @@
      "price": 299000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-641472",
@@ -41245,7 +41245,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/641472",
    "posted": "2026-12-08T11:00:33.961Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41253,7 +41253,7 @@
      "price": 4500000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-641265",
@@ -41277,7 +41277,7 @@
    "phone": "0500919197",
    "url": "https://dealapp.sa/ar/ad-details/641265",
    "posted": "2026-12-08T00:39:39.280Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41285,7 +41285,7 @@
      "price": 11500000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-640132",
@@ -41309,7 +41309,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/640132",
    "posted": "2026-12-06T12:18:19.249Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41317,7 +41317,7 @@
      "price": 3117500.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-638875",
@@ -41341,7 +41341,7 @@
    "phone": "0567340351",
    "url": "https://dealapp.sa/ar/ad-details/638875",
    "posted": "2026-12-04T04:36:10.827Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41349,7 +41349,7 @@
      "price": 3800000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-638082",
@@ -41373,7 +41373,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/638082",
    "posted": "2026-12-02T17:06:26.817Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41381,7 +41381,7 @@
      "price": 1750000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-635722",
@@ -41405,7 +41405,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/635722",
    "posted": "2026-11-28T23:38:26.693Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41413,7 +41413,7 @@
      "price": 385000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-635081",
@@ -41437,7 +41437,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/635081",
    "posted": "2026-11-27T21:35:10.880Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41445,7 +41445,7 @@
      "price": 3900000.74
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-631984",
@@ -41469,7 +41469,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/631984",
    "posted": "2026-11-22T12:46:25.084Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41477,7 +41477,7 @@
      "price": 770000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-631347",
@@ -41501,7 +41501,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/631347",
    "posted": "2026-11-21T11:17:20.162Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41509,7 +41509,7 @@
      "price": 800000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-631340",
@@ -41533,7 +41533,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/631340",
    "posted": "2026-11-21T11:12:42.276Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41541,7 +41541,7 @@
      "price": 700000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-629474",
@@ -41565,7 +41565,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/629474",
    "posted": "2026-11-17T19:08:24.007Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41573,7 +41573,7 @@
      "price": 449000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-626911",
@@ -41597,7 +41597,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/626911",
    "posted": "2026-11-13T21:49:56.034Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41605,7 +41605,7 @@
      "price": 499000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-623318",
@@ -41629,7 +41629,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/623318",
    "posted": "2026-11-07T23:14:08.916Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41637,7 +41637,7 @@
      "price": 930000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-620727",
@@ -41661,7 +41661,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/620727",
    "posted": "2026-11-03T14:00:00.012Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41669,7 +41669,7 @@
      "price": 1071900.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-643790",
@@ -41693,7 +41693,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/643790",
    "posted": "2026-12-12T11:32:58.368Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41701,7 +41701,7 @@
      "price": 7000000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-642138",
@@ -41725,7 +41725,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/642138",
    "posted": "2026-12-09T11:26:11.231Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41733,7 +41733,7 @@
      "price": 1350000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-631442",
@@ -41757,7 +41757,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/631442",
    "posted": "2026-11-21T13:39:08.561Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41765,7 +41765,7 @@
      "price": 310465.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-627193",
@@ -41789,7 +41789,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/627193",
    "posted": "2026-11-14T14:06:32.776Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41797,7 +41797,7 @@
      "price": 2570000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-623002",
@@ -41821,7 +41821,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/623002",
    "posted": "2026-11-07T13:24:27.797Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41829,7 +41829,7 @@
      "price": 380000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-615259",
@@ -41853,7 +41853,7 @@
    "phone": "0500919197",
    "url": "https://dealapp.sa/ar/ad-details/615259",
    "posted": "2026-10-25T00:41:49.447Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41861,7 +41861,7 @@
      "price": 2800000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-613098",
@@ -41885,7 +41885,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/613098",
    "posted": "2026-10-20T20:01:32.951Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41893,7 +41893,7 @@
      "price": 1875000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-613087",
@@ -41917,7 +41917,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/613087",
    "posted": "2026-10-20T19:41:24.607Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41925,7 +41925,7 @@
      "price": 1650000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-612954",
@@ -41949,7 +41949,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/612954",
    "posted": "2026-10-20T16:06:46.752Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41957,7 +41957,7 @@
      "price": 3500000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-593238",
@@ -41981,7 +41981,7 @@
    "phone": "0599359985",
    "url": "https://dealapp.sa/ar/ad-details/593238",
    "posted": "2026-09-17T16:08:46.790Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -41989,7 +41989,7 @@
      "price": 435000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-592172",
@@ -42013,7 +42013,7 @@
    "phone": "0535040487",
    "url": "https://dealapp.sa/ar/ad-details/592172",
    "posted": "2026-09-16T06:31:22.114Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -42021,7 +42021,7 @@
      "price": 490000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-587498",
@@ -42045,7 +42045,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/587498",
    "posted": "2026-09-09T09:10:52.465Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -42053,7 +42053,7 @@
      "price": 495000.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-557277",
@@ -42077,7 +42077,7 @@
    "phone": null,
    "url": "https://dealapp.sa/ar/ad-details/557277",
    "posted": "2026-07-26T05:31:50.179Z",
-   "fetched": "2026-12-21T05:37+00:00",
+   "fetched": "2026-12-24T08:50+00:00",
    "first_seen": "2026-12-14T20:42+00:00",
    "price_history": [
     {
@@ -42085,7 +42085,39 @@
      "price": 2562615.0
     }
    ],
-   "last_seen": "2026-12-24T01:28+00:00"
+   "last_seen": "2026-12-24T08:50+00:00"
+  },
+  {
+   "id": "deal-567917",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في الشامية، مكة المكرمة",
+   "type": "فيلا",
+   "district": "الشامية",
+   "price": 1400000.0,
+   "rooms": 5.0,
+   "baths": null,
+   "area": 307.0,
+   "lat": 21.321181779240767,
+   "lng": 39.67569731992297,
+   "advertiser_type": "وسيط",
+   "advertiser": "عبيد عايض الحارثي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7200848255",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/567917",
+   "posted": "2026-01-22T15:32:41.023Z",
+   "fetched": "2026-12-22T11:34+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1400000.0
+    }
+   ],
+   "last_seen": "2026-12-24T08:50+00:00"
   },
   {
    "id": "deal-591262",
@@ -43174,38 +43206,6 @@
     }
    ],
    "last_seen": "2026-12-23T20:40+00:00"
-  },
-  {
-   "id": "deal-567917",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في الشامية، مكة المكرمة",
-   "type": "فيلا",
-   "district": "الشامية",
-   "price": 1400000.0,
-   "rooms": 5.0,
-   "baths": null,
-   "area": 307.0,
-   "lat": 21.321181779240767,
-   "lng": 39.67569731992297,
-   "advertiser_type": "وسيط",
-   "advertiser": "عبيد عايض الحارثي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7200848255",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/567917",
-   "posted": "2026-01-22T15:32:41.023Z",
-   "fetched": "2026-12-22T11:34+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 1400000.0
-    }
-   ],
-   "last_seen": "2026-12-23T14:54+00:00"
   },
   {
    "id": "deal-523506",
