@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T02:33+00:00",
+ "updated": "2026-12-25T10:28+00:00",
  "sample": false,
  "count": 1434,
  "report": [
-  "✓ ديل - جدة: 45 عرض",
+  "✓ ديل - جدة: 30 عرض",
   "✓ ديل - مكة: 30 عرض"
  ],
  "listings": [
@@ -37,7 +37,7 @@
      "price": 3000000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-651324",
@@ -69,7 +69,7 @@
      "price": 350000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-524302",
@@ -837,7 +837,7 @@
      "price": 8600000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-651022",
@@ -2757,7 +2757,39 @@
      "price": 470000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-650433",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض سكنية للبيع في الهجلة، مكة المكرمة",
+   "type": "ارض سكنية",
+   "district": "الهجلة",
+   "price": 1000998.0,
+   "rooms": null,
+   "baths": null,
+   "area": 666.0,
+   "lat": 21.287676606513642,
+   "lng": 39.82323023688822,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100295026",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/650433",
+   "posted": "2026-12-23T06:13:21.921Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-23T07:13+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "price": 1000998.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-650297",
@@ -2851,38 +2883,6 @@
     {
      "date": "2026-12-23",
      "price": 420000.0
-    }
-   ],
-   "last_seen": "2026-12-23T14:54+00:00"
-  },
-  {
-   "id": "deal-650433",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض سكنية للبيع في الهجلة، مكة المكرمة",
-   "type": "ارض سكنية",
-   "district": "الهجلة",
-   "price": 1000998.0,
-   "rooms": null,
-   "baths": null,
-   "area": 666.0,
-   "lat": 21.287676606513642,
-   "lng": 39.82323023688822,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100295026",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/650433",
-   "posted": "2026-12-23T06:13:21.921Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-23T07:13+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-23",
-     "price": 1000998.0
     }
    ],
    "last_seen": "2026-12-23T14:54+00:00"
@@ -3717,7 +3717,7 @@
      "price": 750005.19
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-650363",
@@ -9669,7 +9669,7 @@
      "price": 460000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-645959",
@@ -9701,39 +9701,7 @@
      "price": 1350000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-622330",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "جدة",
-   "title": "ارض تجارية للبيع في الربوة، جدة",
-   "type": "ارض تجارية",
-   "district": "الربوة",
-   "price": 4800000.0,
-   "rooms": null,
-   "baths": null,
-   "area": 550.0,
-   "lat": 21.619029180486777,
-   "lng": 39.184144181352565,
-   "advertiser_type": "غير معروف",
-   "advertiser": "أبو محمد",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7201214586",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/622330",
-   "posted": "2026-11-05T23:52:36.503Z",
-   "fetched": "2026-12-22T19:18+00:00",
-   "first_seen": "2026-12-22T19:18+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-22",
-     "price": 4800000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-650162",
@@ -9763,6 +9731,38 @@
     {
      "date": "2026-12-22",
      "price": 1150000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-622330",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "جدة",
+   "title": "ارض تجارية للبيع في الربوة، جدة",
+   "type": "ارض تجارية",
+   "district": "الربوة",
+   "price": 4800000.0,
+   "rooms": null,
+   "baths": null,
+   "area": 550.0,
+   "lat": 21.619029180486777,
+   "lng": 39.184144181352565,
+   "advertiser_type": "غير معروف",
+   "advertiser": "أبو محمد",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7201214586",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/622330",
+   "posted": "2026-11-05T23:52:36.503Z",
+   "fetched": "2026-12-22T19:18+00:00",
+   "first_seen": "2026-12-22T19:18+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "price": 4800000.0
     }
    ],
    "last_seen": "2026-12-25T02:33+00:00"
@@ -11624,6 +11624,38 @@
    "last_seen": "2026-12-22T03:55+00:00"
   },
   {
+   "id": "deal-649018",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "عمارة للبيع في النزهة، مكة المكرمة",
+   "type": "عمارة",
+   "district": "النزهة",
+   "price": 3700000.0,
+   "rooms": 5.0,
+   "baths": null,
+   "area": 625.0,
+   "lat": 21.43007239453713,
+   "lng": 39.78594445682352,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100388216",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/649018",
+   "posted": "2026-12-21T04:52:31.544Z",
+   "fetched": "2026-12-25T10:28+00:00",
+   "first_seen": "2026-12-21T05:37+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "price": 3700000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
    "id": "deal-591732",
    "source": "ديل (Deal)",
    "source_key": "deal",
@@ -11654,38 +11686,6 @@
     }
    ],
    "last_seen": "2026-12-24T21:58+00:00"
-  },
-  {
-   "id": "deal-649018",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "عمارة للبيع في النزهة، مكة المكرمة",
-   "type": "عمارة",
-   "district": "النزهة",
-   "price": 3700000.0,
-   "rooms": 5.0,
-   "baths": null,
-   "area": 625.0,
-   "lat": 21.43007239453713,
-   "lng": 39.78594445682352,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100388216",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/649018",
-   "posted": "2026-12-21T04:52:31.544Z",
-   "fetched": "2026-12-21T05:37+00:00",
-   "first_seen": "2026-12-21T05:37+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-21",
-     "price": 3700000.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
   },
   {
    "id": "deal-648941",
@@ -13221,7 +13221,7 @@
      "price": 5000000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-575691",
@@ -14568,38 +14568,6 @@
    "last_seen": "2026-12-23T00:28+00:00"
   },
   {
-   "id": "deal-647560",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في النوارية، مكة المكرمة",
-   "type": "فيلا",
-   "district": "النوارية",
-   "price": 1400000.0,
-   "rooms": 10.0,
-   "baths": null,
-   "area": 524.48,
-   "lat": 21.5562981539069,
-   "lng": 39.771707930973605,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100319631",
-   "phone": "0506199107",
-   "url": "https://dealapp.sa/ar/ad-details/647560",
-   "posted": "2026-12-18T13:15:25.479Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-19T01:16+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-19",
-     "price": 1400000.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
    "id": "deal-647555",
    "source": "ديل (Deal)",
    "source_key": "deal",
@@ -14627,6 +14595,38 @@
     {
      "date": "2026-12-19",
      "price": 3700000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-647560",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في النوارية، مكة المكرمة",
+   "type": "فيلا",
+   "district": "النوارية",
+   "price": 1400000.0,
+   "rooms": 10.0,
+   "baths": null,
+   "area": 524.48,
+   "lat": 21.5562981539069,
+   "lng": 39.771707930973605,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100319631",
+   "phone": "0506199107",
+   "url": "https://dealapp.sa/ar/ad-details/647560",
+   "posted": "2026-12-18T13:15:25.479Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-19T01:16+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-19",
+     "price": 1400000.0
     }
    ],
    "last_seen": "2026-12-23T07:13+00:00"
@@ -15173,7 +15173,7 @@
      "price": 850000.05
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-647409",
@@ -15749,7 +15749,7 @@
      "price": 1100000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-647258",
@@ -15781,7 +15781,7 @@
      "price": 470000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-483542",
@@ -16165,7 +16165,7 @@
      "price": 600000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-527834",
@@ -19781,7 +19781,167 @@
      "price": 2700000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-646496",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض سكنية للبيع في وادي جليل، مكة المكرمة",
+   "type": "ارض سكنية",
+   "district": "وادي جليل",
+   "price": 1300250.0,
+   "rooms": null,
+   "baths": null,
+   "area": 875.0,
+   "lat": 21.46786890157613,
+   "lng": 39.86779761277762,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100313889",
+   "phone": "0506199107",
+   "url": "https://dealapp.sa/ar/ad-details/646496",
+   "posted": "2026-12-16T13:45:55.184Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-16T18:56+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 1300250.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-646487",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "عمارة للبيع في الشهداء، مكة المكرمة",
+   "type": "عمارة",
+   "district": "الشهداء",
+   "price": 1250000.0,
+   "rooms": 30.0,
+   "baths": null,
+   "area": 241.36,
+   "lat": 21.458650473369275,
+   "lng": 39.806659688704706,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100295027",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/646487",
+   "posted": "2026-12-16T13:36:20.687Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-16T18:56+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 1250000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-646481",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "شقة للبيع في المحمدية، مكة المكرمة",
+   "type": "شقة",
+   "district": "المحمدية",
+   "price": 700000.0,
+   "rooms": 6.0,
+   "baths": null,
+   "area": 188.78,
+   "lat": 21.37291148130102,
+   "lng": 39.78254322176873,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100333156",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/646481",
+   "posted": "2026-12-16T13:33:05.878Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-16T18:56+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 700000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-646467",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "عمارة للبيع في الزاهر، مكة المكرمة",
+   "type": "عمارة",
+   "district": "الزاهر",
+   "price": 3000000.0,
+   "rooms": 28.0,
+   "baths": null,
+   "area": 369.34,
+   "lat": 21.441249074521274,
+   "lng": 39.787281955926716,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100332270",
+   "phone": "0506199107",
+   "url": "https://dealapp.sa/ar/ad-details/646467",
+   "posted": "2026-12-16T13:16:51.813Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-16T18:56+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3000000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-643114",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "عمارة للبيع في العمرة الجديدة، مكة المكرمة",
+   "type": "عمارة",
+   "district": "العمرة الجديدة",
+   "price": 4000000.0,
+   "rooms": 4.0,
+   "baths": null,
+   "area": 770.4,
+   "lat": 21.529142003769252,
+   "lng": 39.79393434430944,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100355525",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/643114",
+   "posted": "2026-12-10T20:00:42.358Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-16T18:56+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 4000000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-646118",
@@ -20003,166 +20163,6 @@
     {
      "date": "2026-12-16",
      "price": 1800000.3
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
-   "id": "deal-646496",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض سكنية للبيع في وادي جليل، مكة المكرمة",
-   "type": "ارض سكنية",
-   "district": "وادي جليل",
-   "price": 1300250.0,
-   "rooms": null,
-   "baths": null,
-   "area": 875.0,
-   "lat": 21.46786890157613,
-   "lng": 39.86779761277762,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100313889",
-   "phone": "0506199107",
-   "url": "https://dealapp.sa/ar/ad-details/646496",
-   "posted": "2026-12-16T13:45:55.184Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-16T18:56+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 1300250.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
-   "id": "deal-646487",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "عمارة للبيع في الشهداء، مكة المكرمة",
-   "type": "عمارة",
-   "district": "الشهداء",
-   "price": 1250000.0,
-   "rooms": 30.0,
-   "baths": null,
-   "area": 241.36,
-   "lat": 21.458650473369275,
-   "lng": 39.806659688704706,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100295027",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/646487",
-   "posted": "2026-12-16T13:36:20.687Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-16T18:56+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 1250000.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
-   "id": "deal-646481",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "شقة للبيع في المحمدية، مكة المكرمة",
-   "type": "شقة",
-   "district": "المحمدية",
-   "price": 700000.0,
-   "rooms": 6.0,
-   "baths": null,
-   "area": 188.78,
-   "lat": 21.37291148130102,
-   "lng": 39.78254322176873,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100333156",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/646481",
-   "posted": "2026-12-16T13:33:05.878Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-16T18:56+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 700000.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
-   "id": "deal-646467",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "عمارة للبيع في الزاهر، مكة المكرمة",
-   "type": "عمارة",
-   "district": "الزاهر",
-   "price": 3000000.0,
-   "rooms": 28.0,
-   "baths": null,
-   "area": 369.34,
-   "lat": 21.441249074521274,
-   "lng": 39.787281955926716,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100332270",
-   "phone": "0506199107",
-   "url": "https://dealapp.sa/ar/ad-details/646467",
-   "posted": "2026-12-16T13:16:51.813Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-16T18:56+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 3000000.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
-   "id": "deal-643114",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "عمارة للبيع في العمرة الجديدة، مكة المكرمة",
-   "type": "عمارة",
-   "district": "العمرة الجديدة",
-   "price": 4000000.0,
-   "rooms": 4.0,
-   "baths": null,
-   "area": 770.4,
-   "lat": 21.529142003769252,
-   "lng": 39.79393434430944,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100355525",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/643114",
-   "posted": "2026-12-10T20:00:42.358Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-16T18:56+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 4000000.0
     }
    ],
    "last_seen": "2026-12-23T07:13+00:00"
@@ -20901,7 +20901,7 @@
      "price": 7000000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-644768",
@@ -20933,7 +20933,231 @@
      "price": 510000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-645461",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "شقة للبيع في الشامية، مكة المكرمة",
+   "type": "شقة",
+   "district": "الشامية",
+   "price": 450000.0,
+   "rooms": 4.0,
+   "baths": null,
+   "area": 160.29,
+   "lat": 21.331702115927982,
+   "lng": 39.68019997016733,
+   "advertiser_type": "وسيط",
+   "advertiser": "شركة المهند العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7201302364",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/645461",
+   "posted": "2026-12-14T21:44:40.487Z",
+   "fetched": "2026-12-25T10:28+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 450000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-625694",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض استثمارية للبيع في الحمراء وام الجود، مكة المكرمة",
+   "type": "ارض استثمارية",
+   "district": "الحمراء وام الجود",
+   "price": 790000.0,
+   "rooms": null,
+   "baths": null,
+   "area": 1424.76,
+   "lat": 21.440001640232445,
+   "lng": 39.62540518723812,
+   "advertiser_type": "غير معروف",
+   "advertiser": "محمد بن تكوك السنوسي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7201221534",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/625694",
+   "posted": "2026-11-11T16:14:52.995Z",
+   "fetched": "2026-12-24T16:29+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 790000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-596657",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "شقة للبيع في النوارية، مكة المكرمة",
+   "type": "شقة",
+   "district": "النوارية",
+   "price": 550000.0,
+   "rooms": 5.0,
+   "baths": null,
+   "area": 169.72,
+   "lat": 21.5293214432266,
+   "lng": 39.772881096081406,
+   "advertiser_type": "وسيط",
+   "advertiser": "شركة المهند العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7201147040",
+   "phone": "0552640488",
+   "url": "https://dealapp.sa/ar/ad-details/596657",
+   "posted": "2026-09-23T19:13:08.573Z",
+   "fetched": "2026-12-25T10:28+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 550000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-645513",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض سكنية للبيع في الحمراء وام الجود، مكة المكرمة",
+   "type": "ارض سكنية",
+   "district": "الحمراء وام الجود",
+   "price": 1299024.0,
+   "rooms": null,
+   "baths": null,
+   "area": 2232.0,
+   "lat": 21.431554332054212,
+   "lng": 39.639183187713094,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100248083",
+   "phone": "0506199107",
+   "url": "https://dealapp.sa/ar/ad-details/645513",
+   "posted": "2026-12-15T00:12:19.837Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1299024.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-645499",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في ولي العهد، مكة المكرمة",
+   "type": "فيلا",
+   "district": "ولي العهد",
+   "price": 870000.0,
+   "rooms": 6.0,
+   "baths": null,
+   "area": 501.0,
+   "lat": 21.287454564554913,
+   "lng": 39.72301190186073,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100331469",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/645499",
+   "posted": "2026-12-14T23:04:46.768Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 870000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-645466",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "عمارة للبيع في العمرة الجديدة، مكة المكرمة",
+   "type": "عمارة",
+   "district": "العمرة الجديدة",
+   "price": 3900000.0,
+   "rooms": 14.0,
+   "baths": null,
+   "area": 1082.02,
+   "lat": 21.526310754563927,
+   "lng": 39.79499858033422,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100386721",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/645466",
+   "posted": "2026-12-14T21:52:42.921Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 3900000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-644104",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "عمارة للبيع في الشامية، مكة المكرمة",
+   "type": "عمارة",
+   "district": "الشامية",
+   "price": 1900000.0,
+   "rooms": 18.0,
+   "baths": null,
+   "area": 600.0,
+   "lat": 21.316642626793946,
+   "lng": 39.68620934206566,
+   "advertiser_type": "وسيط",
+   "advertiser": "حكيم للتسويق والوساطة العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100257847",
+   "phone": "0506199107",
+   "url": "https://dealapp.sa/ar/ad-details/644104",
+   "posted": "2026-12-12T19:20:29.315Z",
+   "fetched": "2026-12-23T07:13+00:00",
+   "first_seen": "2026-12-15T10:39+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "price": 1900000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-619331",
@@ -21027,102 +21251,6 @@
     {
      "date": "2026-12-15",
      "price": 600000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-645461",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "شقة للبيع في الشامية، مكة المكرمة",
-   "type": "شقة",
-   "district": "الشامية",
-   "price": 450000.0,
-   "rooms": 4.0,
-   "baths": null,
-   "area": 160.29,
-   "lat": 21.331702115927982,
-   "lng": 39.68019997016733,
-   "advertiser_type": "وسيط",
-   "advertiser": "شركة المهند العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7201302364",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/645461",
-   "posted": "2026-12-14T21:44:40.487Z",
-   "fetched": "2026-12-22T03:55+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 450000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-625694",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض استثمارية للبيع في الحمراء وام الجود، مكة المكرمة",
-   "type": "ارض استثمارية",
-   "district": "الحمراء وام الجود",
-   "price": 790000.0,
-   "rooms": null,
-   "baths": null,
-   "area": 1424.76,
-   "lat": 21.440001640232445,
-   "lng": 39.62540518723812,
-   "advertiser_type": "غير معروف",
-   "advertiser": "محمد بن تكوك السنوسي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7201221534",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/625694",
-   "posted": "2026-11-11T16:14:52.995Z",
-   "fetched": "2026-12-24T16:29+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 790000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-596657",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "شقة للبيع في النوارية، مكة المكرمة",
-   "type": "شقة",
-   "district": "النوارية",
-   "price": 550000.0,
-   "rooms": 5.0,
-   "baths": null,
-   "area": 169.72,
-   "lat": 21.5293214432266,
-   "lng": 39.772881096081406,
-   "advertiser_type": "وسيط",
-   "advertiser": "شركة المهند العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7201147040",
-   "phone": "0552640488",
-   "url": "https://dealapp.sa/ar/ad-details/596657",
-   "posted": "2026-09-23T19:13:08.573Z",
-   "fetched": "2026-12-22T03:55+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 550000.0
     }
    ],
    "last_seen": "2026-12-25T02:33+00:00"
@@ -28419,134 +28547,6 @@
     {
      "date": "2026-12-15",
      "price": 5000000.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
-   "id": "deal-645513",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض سكنية للبيع في الحمراء وام الجود، مكة المكرمة",
-   "type": "ارض سكنية",
-   "district": "الحمراء وام الجود",
-   "price": 1299024.0,
-   "rooms": null,
-   "baths": null,
-   "area": 2232.0,
-   "lat": 21.431554332054212,
-   "lng": 39.639183187713094,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100248083",
-   "phone": "0506199107",
-   "url": "https://dealapp.sa/ar/ad-details/645513",
-   "posted": "2026-12-15T00:12:19.837Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 1299024.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
-   "id": "deal-645499",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في ولي العهد، مكة المكرمة",
-   "type": "فيلا",
-   "district": "ولي العهد",
-   "price": 870000.0,
-   "rooms": 6.0,
-   "baths": null,
-   "area": 501.0,
-   "lat": 21.287454564554913,
-   "lng": 39.72301190186073,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100331469",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/645499",
-   "posted": "2026-12-14T23:04:46.768Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 870000.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
-   "id": "deal-645466",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "عمارة للبيع في العمرة الجديدة، مكة المكرمة",
-   "type": "عمارة",
-   "district": "العمرة الجديدة",
-   "price": 3900000.0,
-   "rooms": 14.0,
-   "baths": null,
-   "area": 1082.02,
-   "lat": 21.526310754563927,
-   "lng": 39.79499858033422,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100386721",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/645466",
-   "posted": "2026-12-14T21:52:42.921Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 3900000.0
-    }
-   ],
-   "last_seen": "2026-12-23T07:13+00:00"
-  },
-  {
-   "id": "deal-644104",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "عمارة للبيع في الشامية، مكة المكرمة",
-   "type": "عمارة",
-   "district": "الشامية",
-   "price": 1900000.0,
-   "rooms": 18.0,
-   "baths": null,
-   "area": 600.0,
-   "lat": 21.316642626793946,
-   "lng": 39.68620934206566,
-   "advertiser_type": "وسيط",
-   "advertiser": "حكيم للتسويق والوساطة العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100257847",
-   "phone": "0506199107",
-   "url": "https://dealapp.sa/ar/ad-details/644104",
-   "posted": "2026-12-12T19:20:29.315Z",
-   "fetched": "2026-12-23T07:13+00:00",
-   "first_seen": "2026-12-15T10:39+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "price": 1900000.0
     }
    ],
    "last_seen": "2026-12-23T07:13+00:00"
@@ -41957,7 +41957,7 @@
      "price": 460000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-644500",
@@ -41989,7 +41989,7 @@
      "price": 600000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-644458",
@@ -42021,7 +42021,7 @@
      "price": 355000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-642532",
@@ -42053,7 +42053,7 @@
      "price": 299000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-641472",
@@ -42085,7 +42085,7 @@
      "price": 4500000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-641265",
@@ -42117,7 +42117,7 @@
      "price": 11500000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-640132",
@@ -42149,7 +42149,7 @@
      "price": 3117500.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-638875",
@@ -42181,7 +42181,7 @@
      "price": 3800000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-638082",
@@ -42213,7 +42213,7 @@
      "price": 1750000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-635722",
@@ -42245,7 +42245,7 @@
      "price": 385000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-635081",
@@ -42277,7 +42277,7 @@
      "price": 3900000.74
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-631984",
@@ -42309,7 +42309,7 @@
      "price": 770000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-631347",
@@ -42341,7 +42341,7 @@
      "price": 800000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-631340",
@@ -42373,7 +42373,7 @@
      "price": 700000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-629474",
@@ -42405,7 +42405,7 @@
      "price": 449000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-626911",
@@ -42437,7 +42437,423 @@
      "price": 499000.0
     }
    ],
-   "last_seen": "2026-12-25T02:33+00:00"
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-643790",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "عمارة تجارية للبيع في الخنساء، مكة المكرمة",
+   "type": "عمارة تجارية",
+   "district": "الخنساء",
+   "price": 7000000.0,
+   "rooms": 18.0,
+   "baths": null,
+   "area": 636.9,
+   "lat": 21.451686341639448,
+   "lng": 39.84725925350188,
+   "advertiser_type": "مطور",
+   "advertiser": "سالم عبيد العتيبي",
+   "developer": "سالم عبيد العتيبي",
+   "fal_license": null,
+   "ad_license": "7100386363",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/643790",
+   "posted": "2026-12-12T11:32:58.368Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 7000000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-642138",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا للبيع في الشامية، مكة المكرمة",
+   "type": "فيلا",
+   "district": "الشامية",
+   "price": 1350000.0,
+   "rooms": 7.0,
+   "baths": null,
+   "area": 277.57,
+   "lat": 21.295156622586585,
+   "lng": 39.688482506240334,
+   "advertiser_type": "غير معروف",
+   "advertiser": "عمر بن محمد المزيني",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100355744",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/642138",
+   "posted": "2026-12-09T11:26:11.231Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1350000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-631442",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض سكنية للبيع في العكيشية، مكة المكرمة",
+   "type": "ارض سكنية",
+   "district": "العكيشية",
+   "price": 310465.0,
+   "rooms": null,
+   "baths": null,
+   "area": 200.3,
+   "lat": 21.211341227060856,
+   "lng": 39.8412639499434,
+   "advertiser_type": "غير معروف",
+   "advertiser": "العتيبي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100351197",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/631442",
+   "posted": "2026-11-21T13:39:08.561Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 310465.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-627193",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "عمارة تجارية سكنية للبيع في الراشدية، مكة المكرمة",
+   "type": "عمارة تجارية سكنية",
+   "district": "الراشدية",
+   "price": 2570000.0,
+   "rooms": 3.0,
+   "baths": 6.0,
+   "area": 388.2,
+   "lat": 21.466422995095947,
+   "lng": 39.9741927428939,
+   "advertiser_type": "غير معروف",
+   "advertiser": "ندى الشمراني",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100349608",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/627193",
+   "posted": "2026-11-14T14:06:32.776Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 2570000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-623002",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "دور للبيع في شرائع المجاهدين، مكة المكرمة",
+   "type": "دور",
+   "district": "شرائع المجاهدين",
+   "price": 380000.0,
+   "rooms": 4.0,
+   "baths": null,
+   "area": 274.05,
+   "lat": 21.49004939617965,
+   "lng": 39.95572032463541,
+   "advertiser_type": "غير معروف",
+   "advertiser": "صالحه شامي عسيري",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100333147",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/623002",
+   "posted": "2026-11-07T13:24:27.797Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 380000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-615259",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "فيلا مع ثلاث شقق للبيع في بطحاء قريش، مكة المكرمة",
+   "type": "فيلا مع ثلاث شقق",
+   "district": "بطحاء قريش",
+   "price": 2800000.0,
+   "rooms": 19.0,
+   "baths": null,
+   "area": 742.91,
+   "lat": 21.35307158777105,
+   "lng": 39.820255849710655,
+   "advertiser_type": "وسيط",
+   "advertiser": "مؤسسة إعتزاز العقارية",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7201181412",
+   "phone": "0500919197",
+   "url": "https://dealapp.sa/ar/ad-details/615259",
+   "posted": "2026-10-25T00:41:49.447Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 2800000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-613098",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض سكنية للبيع في الملك فهد، مكة المكرمة",
+   "type": "ارض سكنية",
+   "district": "الملك فهد",
+   "price": 1875000.0,
+   "rooms": null,
+   "baths": null,
+   "area": 750.0,
+   "lat": 21.407592362507305,
+   "lng": 39.75704030291729,
+   "advertiser_type": "غير معروف",
+   "advertiser": "نبيل جابر عبدلي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100333604",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/613098",
+   "posted": "2026-10-20T20:01:32.951Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1875000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-613087",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض سكنية للبيع في الملك فهد، مكة المكرمة",
+   "type": "ارض سكنية",
+   "district": "الملك فهد",
+   "price": 1650000.0,
+   "rooms": null,
+   "baths": null,
+   "area": 750.0,
+   "lat": 21.40482099012815,
+   "lng": 39.75922613411818,
+   "advertiser_type": "غير معروف",
+   "advertiser": "نبيل جابر عبدلي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100333601",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/613087",
+   "posted": "2026-10-20T19:41:24.607Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 1650000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-612954",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "دور للبيع في الروابي، مكة المكرمة",
+   "type": "دور",
+   "district": "الروابي",
+   "price": 3500000.0,
+   "rooms": 2.0,
+   "baths": null,
+   "area": 324.9,
+   "lat": 21.410147709463015,
+   "lng": 39.83078413543807,
+   "advertiser_type": "غير معروف",
+   "advertiser": "نبيل جابر عبدلي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100288566",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/612954",
+   "posted": "2026-10-20T16:06:46.752Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 3500000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-593238",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "شقة للبيع في المحمدية، مكة المكرمة",
+   "type": "شقة",
+   "district": "المحمدية",
+   "price": 435000.0,
+   "rooms": 3.0,
+   "baths": null,
+   "area": 99.81,
+   "lat": 21.363026221862583,
+   "lng": 39.78153428462922,
+   "advertiser_type": "مطور",
+   "advertiser": "عمار يحي حكمي",
+   "developer": "عمار يحي حكمي",
+   "fal_license": null,
+   "ad_license": "7201135800",
+   "phone": "0599359985",
+   "url": "https://dealapp.sa/ar/ad-details/593238",
+   "posted": "2026-09-17T16:08:46.790Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 435000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-592172",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "شقة للبيع في الهجرة، مكة المكرمة",
+   "type": "شقة",
+   "district": "الهجرة",
+   "price": 490000.0,
+   "rooms": 4.0,
+   "baths": null,
+   "area": 136.92,
+   "lat": 21.371810635257454,
+   "lng": 39.84206513250197,
+   "advertiser_type": "غير معروف",
+   "advertiser": "نبيل جابر عبدلي",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100320947",
+   "phone": "0535040487",
+   "url": "https://dealapp.sa/ar/ad-details/592172",
+   "posted": "2026-09-16T06:31:22.114Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 490000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-587498",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "شقة للبيع في المحمدية، مكة المكرمة",
+   "type": "شقة",
+   "district": "المحمدية",
+   "price": 495000.0,
+   "rooms": 3.0,
+   "baths": null,
+   "area": 99.81,
+   "lat": 21.3632760138828,
+   "lng": 39.781459182626556,
+   "advertiser_type": "مطور",
+   "advertiser": "عمار يحي حكمي",
+   "developer": "عمار يحي حكمي",
+   "fal_license": null,
+   "ad_license": "7201122121",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/587498",
+   "posted": "2026-09-09T09:10:52.465Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 495000.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
+  },
+  {
+   "id": "deal-557277",
+   "source": "ديل (Deal)",
+   "source_key": "deal",
+   "city": "مكة",
+   "title": "ارض سكنية للبيع في المحمدية، مكة المكرمة",
+   "type": "ارض سكنية",
+   "district": "المحمدية",
+   "price": 2562615.0,
+   "rooms": null,
+   "baths": null,
+   "area": 613.8,
+   "lat": 21.371010365471296,
+   "lng": 39.77776320527238,
+   "advertiser_type": "غير معروف",
+   "advertiser": "صالحه شامي عسيري",
+   "developer": null,
+   "fal_license": null,
+   "ad_license": "7100304241",
+   "phone": null,
+   "url": "https://dealapp.sa/ar/ad-details/557277",
+   "posted": "2026-07-26T05:31:50.179Z",
+   "fetched": "2026-12-24T08:50+00:00",
+   "first_seen": "2026-12-14T20:42+00:00",
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "price": 2562615.0
+    }
+   ],
+   "last_seen": "2026-12-25T10:28+00:00"
   },
   {
    "id": "deal-623318",
@@ -42755,422 +43171,6 @@
     {
      "date": "2026-12-14",
      "price": 575000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-643790",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "عمارة تجارية للبيع في الخنساء، مكة المكرمة",
-   "type": "عمارة تجارية",
-   "district": "الخنساء",
-   "price": 7000000.0,
-   "rooms": 18.0,
-   "baths": null,
-   "area": 636.9,
-   "lat": 21.451686341639448,
-   "lng": 39.84725925350188,
-   "advertiser_type": "مطور",
-   "advertiser": "سالم عبيد العتيبي",
-   "developer": "سالم عبيد العتيبي",
-   "fal_license": null,
-   "ad_license": "7100386363",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/643790",
-   "posted": "2026-12-12T11:32:58.368Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 7000000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-642138",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا للبيع في الشامية، مكة المكرمة",
-   "type": "فيلا",
-   "district": "الشامية",
-   "price": 1350000.0,
-   "rooms": 7.0,
-   "baths": null,
-   "area": 277.57,
-   "lat": 21.295156622586585,
-   "lng": 39.688482506240334,
-   "advertiser_type": "غير معروف",
-   "advertiser": "عمر بن محمد المزيني",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100355744",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/642138",
-   "posted": "2026-12-09T11:26:11.231Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 1350000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-631442",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض سكنية للبيع في العكيشية، مكة المكرمة",
-   "type": "ارض سكنية",
-   "district": "العكيشية",
-   "price": 310465.0,
-   "rooms": null,
-   "baths": null,
-   "area": 200.3,
-   "lat": 21.211341227060856,
-   "lng": 39.8412639499434,
-   "advertiser_type": "غير معروف",
-   "advertiser": "العتيبي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100351197",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/631442",
-   "posted": "2026-11-21T13:39:08.561Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 310465.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-627193",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "عمارة تجارية سكنية للبيع في الراشدية، مكة المكرمة",
-   "type": "عمارة تجارية سكنية",
-   "district": "الراشدية",
-   "price": 2570000.0,
-   "rooms": 3.0,
-   "baths": 6.0,
-   "area": 388.2,
-   "lat": 21.466422995095947,
-   "lng": 39.9741927428939,
-   "advertiser_type": "غير معروف",
-   "advertiser": "ندى الشمراني",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100349608",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/627193",
-   "posted": "2026-11-14T14:06:32.776Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 2570000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-623002",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "دور للبيع في شرائع المجاهدين، مكة المكرمة",
-   "type": "دور",
-   "district": "شرائع المجاهدين",
-   "price": 380000.0,
-   "rooms": 4.0,
-   "baths": null,
-   "area": 274.05,
-   "lat": 21.49004939617965,
-   "lng": 39.95572032463541,
-   "advertiser_type": "غير معروف",
-   "advertiser": "صالحه شامي عسيري",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100333147",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/623002",
-   "posted": "2026-11-07T13:24:27.797Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 380000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-615259",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "فيلا مع ثلاث شقق للبيع في بطحاء قريش، مكة المكرمة",
-   "type": "فيلا مع ثلاث شقق",
-   "district": "بطحاء قريش",
-   "price": 2800000.0,
-   "rooms": 19.0,
-   "baths": null,
-   "area": 742.91,
-   "lat": 21.35307158777105,
-   "lng": 39.820255849710655,
-   "advertiser_type": "وسيط",
-   "advertiser": "مؤسسة إعتزاز العقارية",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7201181412",
-   "phone": "0500919197",
-   "url": "https://dealapp.sa/ar/ad-details/615259",
-   "posted": "2026-10-25T00:41:49.447Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 2800000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-613098",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض سكنية للبيع في الملك فهد، مكة المكرمة",
-   "type": "ارض سكنية",
-   "district": "الملك فهد",
-   "price": 1875000.0,
-   "rooms": null,
-   "baths": null,
-   "area": 750.0,
-   "lat": 21.407592362507305,
-   "lng": 39.75704030291729,
-   "advertiser_type": "غير معروف",
-   "advertiser": "نبيل جابر عبدلي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100333604",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/613098",
-   "posted": "2026-10-20T20:01:32.951Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 1875000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-613087",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض سكنية للبيع في الملك فهد، مكة المكرمة",
-   "type": "ارض سكنية",
-   "district": "الملك فهد",
-   "price": 1650000.0,
-   "rooms": null,
-   "baths": null,
-   "area": 750.0,
-   "lat": 21.40482099012815,
-   "lng": 39.75922613411818,
-   "advertiser_type": "غير معروف",
-   "advertiser": "نبيل جابر عبدلي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100333601",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/613087",
-   "posted": "2026-10-20T19:41:24.607Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 1650000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-612954",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "دور للبيع في الروابي، مكة المكرمة",
-   "type": "دور",
-   "district": "الروابي",
-   "price": 3500000.0,
-   "rooms": 2.0,
-   "baths": null,
-   "area": 324.9,
-   "lat": 21.410147709463015,
-   "lng": 39.83078413543807,
-   "advertiser_type": "غير معروف",
-   "advertiser": "نبيل جابر عبدلي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100288566",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/612954",
-   "posted": "2026-10-20T16:06:46.752Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 3500000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-593238",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "شقة للبيع في المحمدية، مكة المكرمة",
-   "type": "شقة",
-   "district": "المحمدية",
-   "price": 435000.0,
-   "rooms": 3.0,
-   "baths": null,
-   "area": 99.81,
-   "lat": 21.363026221862583,
-   "lng": 39.78153428462922,
-   "advertiser_type": "مطور",
-   "advertiser": "عمار يحي حكمي",
-   "developer": "عمار يحي حكمي",
-   "fal_license": null,
-   "ad_license": "7201135800",
-   "phone": "0599359985",
-   "url": "https://dealapp.sa/ar/ad-details/593238",
-   "posted": "2026-09-17T16:08:46.790Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 435000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-592172",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "شقة للبيع في الهجرة، مكة المكرمة",
-   "type": "شقة",
-   "district": "الهجرة",
-   "price": 490000.0,
-   "rooms": 4.0,
-   "baths": null,
-   "area": 136.92,
-   "lat": 21.371810635257454,
-   "lng": 39.84206513250197,
-   "advertiser_type": "غير معروف",
-   "advertiser": "نبيل جابر عبدلي",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100320947",
-   "phone": "0535040487",
-   "url": "https://dealapp.sa/ar/ad-details/592172",
-   "posted": "2026-09-16T06:31:22.114Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 490000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-587498",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "شقة للبيع في المحمدية، مكة المكرمة",
-   "type": "شقة",
-   "district": "المحمدية",
-   "price": 495000.0,
-   "rooms": 3.0,
-   "baths": null,
-   "area": 99.81,
-   "lat": 21.3632760138828,
-   "lng": 39.781459182626556,
-   "advertiser_type": "مطور",
-   "advertiser": "عمار يحي حكمي",
-   "developer": "عمار يحي حكمي",
-   "fal_license": null,
-   "ad_license": "7201122121",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/587498",
-   "posted": "2026-09-09T09:10:52.465Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 495000.0
-    }
-   ],
-   "last_seen": "2026-12-25T02:33+00:00"
-  },
-  {
-   "id": "deal-557277",
-   "source": "ديل (Deal)",
-   "source_key": "deal",
-   "city": "مكة",
-   "title": "ارض سكنية للبيع في المحمدية، مكة المكرمة",
-   "type": "ارض سكنية",
-   "district": "المحمدية",
-   "price": 2562615.0,
-   "rooms": null,
-   "baths": null,
-   "area": 613.8,
-   "lat": 21.371010365471296,
-   "lng": 39.77776320527238,
-   "advertiser_type": "غير معروف",
-   "advertiser": "صالحه شامي عسيري",
-   "developer": null,
-   "fal_license": null,
-   "ad_license": "7100304241",
-   "phone": null,
-   "url": "https://dealapp.sa/ar/ad-details/557277",
-   "posted": "2026-07-26T05:31:50.179Z",
-   "fetched": "2026-12-24T08:50+00:00",
-   "first_seen": "2026-12-14T20:42+00:00",
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "price": 2562615.0
     }
    ],
    "last_seen": "2026-12-25T02:33+00:00"
